@@ -1,0 +1,9 @@
+node_modules/
+output/
+.scraper/
+.e2e/
+package-lock.json
+.agents/
+.claude/
+.codex/
+.cursor/
